@@ -27,6 +27,16 @@ Fei Wang, Haoran Song, Xiaoxuan Meng, Ting Wang, Xuanjing Ji, Yongkang Ji, Can J
 
 压缩包包含三份可用于首次试跑的 UTF-8 测试文本。正式运行默认从 `test_data/` 读取文本，结果写入 `test_output/`。换成自己的数据时，把每条回答或访谈记录保存为单独的 `.txt` 文件，然后在 **路径** 页选择对应目录。
 
+## 界面预览
+
+**运行与结果预览。** 左侧显示五个分析阶段的进度，可以勾选需要执行的阶段。右侧显示输出文件和运行日志。图中预览的是离线演示生成的理论故事线。
+
+![运行页。左侧列出已完成的五个阶段，右侧预览离线演示的理论故事线。](docs/app-preview.png)
+
+**API 与模型。** 上方选择文本生成服务、填写模型 ID 并测试连接。下方选择用于两轮合并的本地嵌入模型文件夹。图中以 Ollama 和 Qwen3-Embedding-0.6B 为例。
+
+![模型设置页。上方为 Ollama 接口和模型 ID，下方为本地嵌入模型路径。](docs/app-model-settings.png)
+
 ## 配置模型
 
 | 模型 | 负责的步骤 | 怎么设置 |
